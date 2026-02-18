@@ -1,0 +1,13 @@
+2024-08-30 10:07:11,201 : INFO : utility : Finished logger configuration!
+2024-08-30 10:07:11,201 : INFO : utility : Load config from scripts/config.yml
+2024-08-30 10:07:11,203 : INFO : utility : config: {'processed_train': 'data/train.csv', 'ensemble_model': 'RandomForestClassifier', 'model_config': {'n_estimators': 100, 'random_state': 42}, 'model_path': 'model/rf_model.pkl'}
+2024-08-30 10:07:11,203 : INFO : utility : -------------------Load the processed data-------------------
+2024-08-30 10:07:11,217 : INFO : utility : cols: ['fixed_acidity', 'volatile_acidity', 'citric_acid', 'residual_sugar', 'chlorides', 'free_sulfur_dioxide', 'total_sulfur_dioxide', 'density', 'pH', 'sulphates', 'alcohol', 'quality']
+2024-08-30 10:07:11,217 : INFO : utility : X: (1279, 11)
+2024-08-30 10:07:11,218 : INFO : utility : y: (1279,)
+2024-08-30 10:07:11,218 : INFO : utility : -------------------Initiate model-------------------
+2024-08-30 10:07:11,218 : INFO : utility : Train model using RandomForestClassifier, {'n_estimators': 100, 'random_state': 42}
+2024-08-30 10:07:11,501 : INFO : utility : Train score: 1.0
+2024-08-30 10:07:12,732 : INFO : utility : CV score: 0.8991513480392157
+2024-08-30 10:07:12,732 : INFO : utility : -------------------Persist model-------------------
+2024-08-30 10:07:12,737 : INFO : utility : Persisted model to model\rf_model.pkl
